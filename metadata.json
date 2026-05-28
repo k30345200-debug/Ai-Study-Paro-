@@ -1,0 +1,6 @@
+{
+  "name": "StudyAI Pro",
+  "description": "Smart study notes, summaries, quizzes, flashcards, translator, and study planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
